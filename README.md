@@ -2,7 +2,7 @@
 
 ### Building things I find interesting.
 
-<a href="https://rushibalapure.site" target="_blank"><img src="https://img.shields.io/badge/Website-f4f2eb?style=flat&logo=astro&logoColor=333" /></a> <a href="https://www.linkedin.com/in/rushi-balapure-75148022a/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a> <a href="mailto:rushibalapure2003@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
+<a href="https://rushibalapure.site" target="_blank"><img src="https://img.shields.io/badge/Website-f4f2eb?style=flat&logo=astro&logoColor=333" /></a> <a href="https://www.linkedin.com/in/rushi-balapure-75148022a/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a> <a href="https://x.com/Rush1Balapure" target="_blank"><img src="https://img.shields.io/badge/X-000000?logo=x&logoColor=white" /></a> <a href="mailto:rushibalapure2003@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
 
 ---
 
@@ -31,11 +31,11 @@ I'm an engineer by nature — I tackle every problem, whether it's software, mec
 
 <p align="center">
   <img
-    src="https://github-readme-stats-eight-theta.vercel.app/api?username=Rushi-Balapure&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true"
+    src="https://github-readme-stats.vercel.app/api?username=Rushi-Balapure&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true"
     height="180"
   />
   <img
-    src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Rushi-Balapure&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rushi-Balapure&theme=dark&hide_border=true&layout=compact"
     height="180"
   />
 </p>
